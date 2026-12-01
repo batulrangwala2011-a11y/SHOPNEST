@@ -323,3 +323,98 @@ justify-content:center;
 }
 
 }
+/* HERO SECTION */
+
+.hero{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:70px 80px;
+
+    background:#ffd6e5;
+
+}
+
+.hero-text{
+
+    width:50%;
+
+}
+
+.hero-text h2{
+
+    font-size:55px;
+
+    color:#d85b8c;
+
+    margin-bottom:20px;
+
+}
+
+.hero-text p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#555;
+
+    margin-bottom:35px;
+
+}
+
+.shop-btn{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#d85b8c;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.shop-btn:hover{
+
+    background:#bf4776;
+
+    transform:translateY(-3px);
+
+}
+
+.hero-image{
+
+    width:40%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.circle{
+
+    width:350px;
+
+    height:350px;
+
+    background:white;
+
+    border-radius:50%;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.10);
+
+}
