@@ -111,3 +111,215 @@ aside li:hover{
     color:#d96b95;
     transform:translateX(5px);
 }
+/* ===================================
+   SHOPNEST 2.0 - PART 2
+=================================== */
+
+/* PRODUCTS */
+
+.products h2{
+    color:#d96b95;
+    margin-bottom:25px;
+    font-size:32px;
+}
+
+.product-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.15);
+
+}
+
+.image{
+
+    height:220px;
+
+    background:linear-gradient(
+    135deg,
+    #ffeaf3,
+    #ffd7e8);
+
+}
+
+.card h3{
+
+    padding:18px 20px 8px;
+
+    font-size:22px;
+
+}
+
+.card p{
+
+    padding:0 20px;
+
+    color:#d96b95;
+
+    font-size:20px;
+
+    font-weight:600;
+
+}
+
+.card button{
+
+    width:calc(100% - 40px);
+
+    margin:20px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#d96b95;
+
+    color:white;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.card button:hover{
+
+    background:#bf4d79;
+
+}
+
+/* FOOTER */
+
+footer{
+
+    margin-top:40px;
+
+    background:white;
+
+    padding:30px;
+
+    text-align:center;
+
+    color:#666;
+
+    box-shadow:0 -5px 15px rgba(0,0,0,.05);
+
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#d96b95;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ffe8f1;
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+
+main{
+
+grid-template-columns:1fr;
+
+}
+
+aside{
+
+margin-bottom:20px;
+
+}
+
+.product-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+header{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.search-box input{
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:700px){
+
+.product-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.logo h1{
+
+font-size:48px;
+
+}
+
+.tagline{
+
+font-size:22px;
+
+}
+
+.menu{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+}
