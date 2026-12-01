@@ -418,3 +418,32 @@ justify-content:center;
     box-shadow:0 15px 30px rgba(0,0,0,.10);
 
 }
+/* CATEGORY CARDS */
+
+.category{
+
+    background:#ffe8f1;
+
+    padding:14px 18px;
+
+    margin-bottom:15px;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-weight:500;
+
+}
+
+.category:hover{
+
+    background:#d96b95;
+
+    color:white;
+
+    transform:translateX(6px);
+
+}
