@@ -2,23 +2,55 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>ShopNest</title>
 
-    <link rel="stylesheet"
-          href="style.css">
+    <link rel="stylesheet" href="style.css">
 
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap"
-          rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
-    <body>
-    <section class="hero">
+
+<body>
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+
+        <h1>ShopNest</h1>
+
+        <p class="tagline">
+            Handmade Crochet Creations
+        </p>
+
+    </div>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            placeholder="Search crochet products...">
+
+    </div>
+
+    <div class="menu">
+
+        <a href="#">♡ Wishlist</a>
+
+        <a href="#">👤 Account</a>
+
+        <a href="#">🛒 Cart</a>
+
+        <a href="#">📞 Contact</a>
+
+    </div>
+
+</header>
+<!-- HERO SECTION -->
+
+<section class="hero">
 
     <div class="hero-text">
 
@@ -42,196 +74,109 @@
     </div>
 
 </section>
+<!-- MAIN -->
 
-<body>
+<main>
 
-    <!-- HEADER -->
+    <!-- SIDEBAR -->
 
-    <header>
+    <aside>
 
-        <div class="logo">
+        <h2>Shop by Category</h2>
 
-            <h1>ShopNest</h1>
-
-            <p class="tagline">
-
-                Handmade Crochet Creations
-
-            </p>
-
+        <div class="category" data-category="all">
+            🛍️ All Products
         </div>
 
-
-        <div class="search-box">
-
-            <input
-                type="text"
-                placeholder="Search crochet products...">
-
+        <div class="category" data-category="spring">
+            🌸 Spring Collection
         </div>
 
-
-        <div class="menu">
-
-            <a href="#">♡ Wishlist</a>
-
-            <a href="#">👤 Account</a>
-
-            <a href="#">🛒 Cart</a>
-
-            <a href="#">📞 Contact</a>
-
+        <div class="category" data-category="summer">
+            ☀ Summer Collection
         </div>
 
-    </header>
+        <div class="category" data-category="fall">
+            🍂 Fall Collection
+        </div>
 
+        <div class="category" data-category="winter">
+            ❄ Winter Collection
+        </div>
 
+        <div class="category" data-category="gifts">
+            🎁 Crochet Gifts
+        </div>
 
-    <!-- MAIN -->
+        <div class="category" data-category="baby">
+            👶 Baby Products
+        </div>
 
-    <main>
+        <div class="category" data-category="plushies">
+            🧸 Plushies
+        </div>
 
-        <!-- Sidebar -->
+        <div class="category" data-category="bags">
+            👜 Bags & Accessories
+        </div>
 
-        <aside>
+        <div class="category" data-category="charms">
+            ✨ Crochet Charms
+        </div>
 
-    <h2>Shop by Category</h2>
+    </aside>
+<!-- PRODUCTS -->
 
-    <div class="category">
+<section class="products">
 
-        🌸 Spring Collection
+    <h2>Featured Products</h2>
+
+    <div class="product-grid">
+
+        <div class="card" data-category="spring">
+            <div class="image"></div>
+            <h3>Daisy Flower</h3>
+            <p>₹199</p>
+            <button>View Product</button>
+        </div>
+
+        <div class="card" data-category="gifts">
+            <div class="image"></div>
+            <h3>Bear Coaster</h3>
+            <p>₹149</p>
+            <button>View Product</button>
+        </div>
+
+        <div class="card" data-category="spring">
+            <div class="image"></div>
+            <h3>Tulip Bouquet</h3>
+            <p>₹499</p>
+            <button>View Product</button>
+        </div>
+
+        <div class="card" data-category="plushies">
+            <div class="image"></div>
+            <h3>Mini Bee Plush</h3>
+            <p>₹299</p>
+            <button>View Product</button>
+        </div>
 
     </div>
 
-    <div class="category">
+</section>
 
-        ☀ Summer Collection
+</main>
+    <!-- FOOTER -->
 
-    </div>
+<footer>
 
-    <div class="category">
+    <p>© 2026 ShopNest • Handmade with Love 🩷</p>
 
-        🍂 Fall Collection
+</footer>
 
-    </div>
-
-    <div class="category">
-
-        ❄ Winter Collection
-
-    </div>
-
-    <div class="category">
-
-        🎁 Crochet Gifts
-
-    </div>
-
-    <div class="category">
-
-        👶 Baby Products
-
-    </div>
-
-    <div class="category">
-
-        🧸 Plushies
-
-    </div>
-
-    <div class="category">
-
-        👜 Bags & Accessories
-
-    </div>
-
-    <div class="category">
-
-        ✨ Crochet Charms
-
-    </div>
-
-</aside>
-
-        </aside>
-
-
-
-        <!-- Products -->
-
-        <section class="products">
-
-            <h2>Featured Products</h2>
-
-            <div class="product-grid">
-
-                <div class="card">
-
-                    <div class="image"></div>
-
-                    <h3>Daisy Flower</h3>
-
-                    <p>₹199</p>
-
-                    <button>View Product</button>
-
-                </div>
-
-
-                <div class="card">
-
-                    <div class="image"></div>
-
-                    <h3>Bear Coaster</h3>
-
-                    <p>₹149</p>
-
-                    <button>View Product</button>
-
-                </div>
-
-
-                <div class="card">
-
-                    <div class="image"></div>
-
-                    <h3>Tulip Bouquet</h3>
-
-                    <p>₹499</p>
-
-                    <button>View Product</button>
-
-                </div>
-
-
-                <div class="card">
-
-                    <div class="image"></div>
-
-                    <h3>Mini Bee Plush</h3>
-
-                    <p>₹299</p>
-
-                    <button>View Product</button>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-
-    <footer>
-
-        © 2026 ShopNest • Handmade with Love 🩷
-
-    </footer>
-
-    <script src="script.js"></script>
+<script src="script.js"></script>
 
 </body>
 
 </html>
+    
